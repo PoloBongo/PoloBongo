@@ -1,5 +1,5 @@
 <!-- REPO_COUNT_START -->
-![Total Repositories](https://img.shields.io/badge/Total_Repos-62-blue?style=for-the-badge&logo=github)
+![Total Repositories](https://img.shields.io/badge/Total_Repos-63-blue?style=for-the-badge&logo=github)
 <!-- REPO_COUNT_END -->
 ## [Mon Portfolio](https://www.arthur-portfolio.dev/)
 
