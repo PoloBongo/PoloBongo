@@ -5,8 +5,8 @@
 
 ## ⭐ Mes statistiques
 
-![GitHub Stats](https://ghstats.dev/api/card?username=PoloBongo&theme=tokyonight)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=PoloBongo&show_icons=true&theme=tokyonight&hide_border=true)
 
 ## 💻 Mes langages
 
-![Top Languages](https://ghstats.dev/api/langs?username=PoloBongo&theme=tokyonight&layout=compact)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=PoloBongo&theme=tokyonight&layout=compact&hide_border=true)
